@@ -7,7 +7,7 @@ I enjoy programming and problem-solving, and I like projects that push me to lea
 
 ## 🛠️ Skills
 
-- **Languages:** Java, Python, C, C++, JavaScript
+- **Languages:** Java, Python
 - **Web:** HTML, CSS, React, Node.js, Express
 - **Database:** PostgreSQL
 - **Testing & CI:** Jest, Cypress, GitHub Actions
