@@ -1,36 +1,49 @@
+# Hi, I’m Pooja Reddy 👋
 
-# **Hi, I'm Pooja Reddy! 👋**  
+**Computer Science & Engineering (AI) student, 7th semester**
+Dayananda Sagar Academy of Technology and Management
 
-### **About Me**  
-I’m a **2nd-year Computer Science & Engineering (AI) undergraduate** at **Dayananda Sagar Academy of Technology and Management**. Passionate about programming and problem-solving, I enjoy working on projects that challenge me to learn and grow.  
+I enjoy programming and problem-solving, and I like projects that push me to learn something new. I’m preparing for software development roles at product-based companies.
 
-🔹 **Skills:** C, C++, HTML, JavaScript, CSS  
-🔹 **Knowledge Areas:** Computer Design, Operating Systems  
-🔹 **Eager to explore** new technologies and contribute to meaningful projects!  
+## 🛠️ Skills
 
+- **Languages:** Java, Python, C, C++, JavaScript
+- **Web:** HTML, CSS, React, Node.js, Express
+- **Database:** PostgreSQL
+- **Testing & CI:** Jest, Cypress, GitHub Actions
+- **Core CS:** Data Structures & Algorithms, Operating Systems, Computer Design
+- **Exploring:** Quantum computing with Qiskit, Retrieval-Augmented Generation (RAG)
 
+## 🚀 Projects
 
-## **🎮 Featured Project: Shadow Jumper**  
-**Shadow Jumper** is a **2D vertical platformer game** built using **HTML5 Canvas** and vanilla **JavaScript**.  
+### ✅ TaskFlow
+A full-stack Kanban-style task and bug tracker where teams create projects, invite members, move tasks across a board and comment on them.
 
-### **🚀 Key Features**  
-✔ **Smooth physics-based movement** (gravity, jumping)  
-✔ **Procedurally generated platforms** for endless climbing  
-✔ **Dynamic difficulty** (enemy speed scales with progress)  
-✔ **High-score tracking** using `localStorage`  
-✔ **Retro-style graphics** and immersive soundtrack  
-✔ **Quick restart** with player credits    
+- JWT authentication with admin and member roles
+- API and end-to-end tests that run on every push through GitHub Actions
+- **Tech:** React, Node.js, Express, PostgreSQL, Jest, Supertest, Cypress
 
+[View repository](https://github.com/poojareddyyy/TaskFlow)
 
+### 🔍 Job Scam & Recruitment Verification (RAG)
+Analyses job postings, recruiter messages and emails for signs of recruitment scams, and shows the evidence behind each risk score.
 
-## **🌱 What’s Next?**  
-I’m actively looking for:  
-- **Internship opportunities** in software development  
-- **Collaborations** on open-source or innovative projects  
-- **Learning** new frameworks and tools to expand my skills  
+- Hybrid retrieval (BM25 and vector search) with claim verification against known company data
+- Rule-based risk engine that can be blended with a trained classifier; the LLM only explains the result
+- **Tech:** Python, Streamlit, Chroma, TF-IDF + Logistic Regression
 
-📫 **Let’s connect!**    
-LinkedIn: www.linkedin.com/in/pooja-reddy-a96126360  
-GitHub: https://github.com/poojareddyyy  
-Email: poojareddy0421@gmail.com  
+[View repository](https://github.com/poojareddyyy/job-scam-rag)
 
+📂 [See all my repositories](https://github.com/poojareddyyy?tab=repositories)
+
+## 🌱 What’s Next
+
+- Practising DSA in Java
+- Looking for software development internships and full-time opportunities
+- Open to collaborating on open-source and innovative projects
+
+## 📫 Let’s Connect
+
+- [LinkedIn](https://www.linkedin.com/in/pooja-reddy-a96126360)
+- [GitHub](https://github.com/poojareddyyy)
+- [Email](mailto:poojareddy0421@gmail.com)
